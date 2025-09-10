@@ -627,7 +627,7 @@ $\kME$ decreases and the support interval becomes narrower. This is because an
 alternative closer to the data clearly has better predictive accuracy of the
 data than an alternative further away, and thus fewer point null hypotheses can
 outpredict it. Figure~\ref{fig:normal} illustrates this phenomenon with another
-prior distributions (one with mean at the observed test score $\bar{y} =
+prior distribution (one with mean at the observed test score $\bar{y} =
 \Sexpr{round(y, 2)}$, the blue SC). The SC has its mode still at the observed
 mean test score but shows a far narrower $k = 1$ support interval from
 $\Sexpr{round(sis[2,1], 1)}$ to $\Sexpr{round(sis[2,2], 1)}$ than the orange SC
@@ -1106,7 +1106,7 @@ value of the nuisance parameter), special priors must be assigned to them
 The universal bound can thus be used to transform SCs into conservative
 \textit{P}-values and confidence sets, e.g., a $k = 1/20$ support set obtained
 from a SC corresponds to a 95\% conservative confidence set and $p =
-\min\{\BF_{01}, 1\}$ corresponds to a conservative $P$-value. Remarkably, the
+\min\{\BF_{01}, 1\}$ corresponds to a conservative \textit{P}-value. Remarkably, the
 bound holds without adjustment even in `optional stopping' settings where data
 collection is continuously monitored and stopped as soon as evidence against
 $H_{0}$ is found \citep{Robbins1970}. However, it is important to note that
@@ -2179,8 +2179,8 @@ estimates.
 
 The MCMC analysis took the longest of the three (around 5 minutes to run),
 followed by the INLA analysis (about a second to run), followed by the
-univariate analysis (almost instantaneous). *Despite the many MCMC samples that
-were taken to obtain smooth SCs*, we can see that the SCs based on MCMC and INLA
+univariate analysis (almost instantaneous). Despite the many MCMC samples that
+were taken to obtain smooth SCs, we can see that the SCs based on MCMC and INLA
 (with default settings) may still have inaccuracies or cannot be computed in the
 outer regions of the SC, since these are regions where the posterior density is
 close to zero. We can also see that the univariate normal SC agrees reasonably
@@ -2191,7 +2191,7 @@ returned a posterior density of zero. In this case, the normal approximation SC
 could be used cautiously as an extrapolation of the MCMC and INLA SCs.
 
 Concering the effect of the intervention, the SC (based on MCMC) for the
-variable `After intervention (top left panel) has its mode at
+variable `After intervention' (top left panel) has its mode at
 $\widehat{\text{OR}}_{\mathrm{ME}} = 1/\Sexpr{round(1/exp(subset(meeDF, coef ==
   "After intervention" & method == "MCMC")["mee"]), 1)}$ indicating a negative
 association between the text-based intervention and the presence of street
@@ -2297,15 +2297,15 @@ Bayesian, likelihoodist, or predictive reasoning may all motivate the Bayes
 factor as a natural tool for quantifying the relative evidence or support of
 competing hypotheses. Nevertheless, neither the Bayes factor nor any other
 measure of statistical evidence is infallible or suitable for all purposes. In
-fact, there is empirical evidence that researchers sometimes misuse or
-misinterpret Bayes factors. For example, Bayes factors are sometimes erronously
-interpreted as absolute rather than relative evidence, or as posterior odds
-rather than updating factors \citep{Wong2022, Tendeiro2024}. Bayes factors by
-construction do not take into account the prior probabilities of their
-contrasted hypotheses, so they may indicate strong support for a hypothesis even
-though this hypothesis would still remain unlikely when combined with its prior
-probability \citep{Lavine1999, Good2001}. Any type of statistical inference can
-lead to distorted scientific inferences if used in a bright-line fashion without
+fact, there is empirical evidence that some researchers misuse or misinterpret
+Bayes factors. For example, Bayes factors are sometimes erronously interpreted
+as absolute rather than relative evidence, or as posterior odds rather than
+updating factors \citep{Wong2022, Tendeiro2024}. Bayes factors by construction
+do not take into account the prior probabilities of their contrasted hypotheses,
+so they may indicate strong support for a hypothesis even though this hypothesis
+would still remain unlikely when combined with its prior probability
+\citep{Lavine1999, Good2001}. Any type of statistical inference can lead to
+distorted scientific inferences if used in a bright-line fashion without
 consideration of contextual factors \citep{Goodman2016, Greenland2023}. We
 believe that SCs are useful in this regard because they shift the focus from
 finding evidence against a single null hypothesis to making gradual and
