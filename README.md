@@ -1,17 +1,18 @@
 ## A Bayes Factor Framework for Unified Parameter Estimation and Hypothesis Testing
 
-This repository contains code and data related to the preprint
+This repository contains code and data related to the paper
 
->  Pawel, S. (2024). A Bayes Factor Framework for Unified Parameter Estimation and Hypothesis Testing. <https://doi.org/10.48550/arxiv.2403.09350>
+>  Pawel, S. (2025). A Bayes Factor Framework for Unified Parameter Estimation and Hypothesis Testing. *British Journal of Mathematical and Statistical Psychology*. <https://doi.org/10.1111/bmsp.70011>
   
 A BibTeX entry is given by
 
 ```BibTeX
-@article{Pawel2024,
-  year = {2024},
+@article{Pawel2025,
+  year = {2025},
   author = {Samuel Pawel},
   title = {A {Bayes} Factor Framework for Unified Parameter Estimation and Hypothesis Testing},
-  url = {https://doi.org/10.48550/arxiv.2403.09350},
+  journal = {British Journal of Mathematical and Statistical Psychology},
+  doi = {10.1111/bmsp.70011},
   note = {Preprint}
 }
 ```
